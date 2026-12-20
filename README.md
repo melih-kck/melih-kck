@@ -1,15 +1,17 @@
 # Melih Küçük
 
-I study Computer Engineering at Dokuz Eylül University. I build real-time web apps and use Java and C# to explore how data structures shape search, games and everyday tools.
+I study Computer Engineering at Dokuz Eylül University. I use Java and C# to explore data structures and algorithms through search tools, games and simulations.
 
 ## Featured projects
 
 | Project | What you can try |
 | --- | --- |
-| [Daha Yakın](https://github.com/melih-kck/daha-yakin) · [Live demo](https://aramizda-iki-kalp.melih-02031.chatgpt.site/) | Join a private room from two phones and play 18 synchronized games. Built with TypeScript, React and Cloudflare D1. |
-| [Saklı Terapi](https://github.com/melih-kck/sakli-terapi) · [Live demo](https://sakli-terapi.vercel.app/) | Explore privacy controls and video sessions in a React, Supabase and WebRTC prototype using fictional data. |
 | [Inverted Index](https://github.com/melih-kck/CME2201-Inverted-Index) | Search text files by term frequency and compare eight hash table configurations. [Benchmark results](https://github.com/melih-kck/CME2201-Inverted-Index#benchmark-results) |
 | [Maze Solver](https://github.com/melih-kck/CME2201-Maze-Solver) | Compare depth-first and breadth-first search, then see how cell costs change the route. [Worked example](https://github.com/melih-kck/CME2201-Maze-Solver#example) |
+| [Daha Yakın](https://github.com/melih-kck/daha-yakin) · [Live demo](https://aramizda-iki-kalp.melih-02031.chatgpt.site/) | Join a private room from two phones and play 18 synchronized games. Built with TypeScript, React and Cloudflare D1. |
+| [Saklı Terapi](https://github.com/melih-kck/sakli-terapi) · [Live demo](https://sakli-terapi.vercel.app/) | Explore privacy controls and video sessions in a React, Supabase and WebRTC prototype using fictional data. |
+
+I used AI to implement the web features in Daha Yakın and Saklı Terapi.
 
 <details>
 <summary>Preview the web apps</summary>
@@ -38,11 +40,7 @@ I study Computer Engineering at Dokuz Eylül University. I build real-time web a
 
 ## Technical skills
 
-**Languages** · Java, C#, TypeScript, JavaScript, SQL
-
-**Web & infrastructure** · React, .NET, WebRTC, Cloudflare Workers, D1, Supabase
-
-**Testing** · GitHub Actions, [search checks](https://github.com/melih-kck/CME2201-Inverted-Index/actions/workflows/ci.yml), [pathfinding checks](https://github.com/melih-kck/CME2201-Maze-Solver/actions/workflows/ci.yml)
+**Programming languages** · Java and C#
 
 ## Contact
 
